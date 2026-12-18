@@ -13,24 +13,46 @@
       <a href="#about">About</a>
       <a href="#activities">Activities</a>
       <a href="#events">Events</a>
-      <a href="#announcements">Announcements</a>
+      <a href="#faq">FAQ</a>
+      <a href="#team">Team</a>
       <a href="#contact">Contact</a>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">Dark Mode</button>
     </nav>
   </header>
 
   <section class="hero">
     <h1>Microsoft Learn Student Ambassadors</h1>
     <p>Learn, build, and grow with the tech community at D. Y. Patil College of Engineering &amp; Technology, Kolhapur.</p>
-    <a href="#events" class="btn">Explore Events</a>
+  </section>
+
+  <section class="stats-bar">
+    <div class="stat-item">
+      <strong>50+</strong>
+      <span>Active Members</span>
+    </div>
+    <div class="stat-item">
+      <strong>Azure, AI &amp; Dev Tools</strong>
+      <span>Core Focus Tracks</span>
+    </div>
+    <div class="stat-item">
+      <strong>Alt. Saturdays</strong>
+      <span>9:00 AM – 1:00 PM</span>
+    </div>
+    
+    <div class="stat-item">
+      <strong>100%</strong>
+      <span>Student-Led Chapter</span>
+    </div>
   </section>
 
   <main>
     <section id="about" class="section">
       <h2>About the Club</h2>
       <p>
-        The MLSA Club at DYPCET is a student-led community focused on peer learning, hands-on workshops,
-        cloud computing, Git/GitHub, and modern software development. We bridge the gap between classroom
-        theory and real-world industry tools.
+        The MLSA Club at DYPCET is a student-led community exploring the full Microsoft ecosystem—from
+        Azure cloud, AI &amp; Copilot, and Power Platform to GitHub, VS Code, and modern software development.
+        Through peer learning and hands-on workshops, we bridge the gap between classroom theory and
+        real-world industry tools.
       </p>
     </section>
 
@@ -53,19 +75,25 @@
     </section>
 
     <section id="events" class="section">
-      <h2>Upcoming &amp; Recent Events</h2>
+      <h2>Events</h2>
       <div class="grid">
-        <div class="card">
-          <span class="tag">Completed</span>
-          <h3>Git &amp; GitHub Bootcamp</h3>
-          <p>Introduction to repositories, commits, branching, and hosting with GitHub Pages.</p>
-          <p class="meta">Venue: Seminar Hall</p>
-        </div>
         <div class="card">
           <span class="tag upcoming">Upcoming</span>
           <h3>FY MSE Mini Project Showcase</h3>
-          <p>Team presentations and live demos of first-year club projects.</p>
+          <p>Team presentations and live demos of first-year web and GitHub projects.</p>
           <p class="meta">Venue: CSE Lab</p>
+        </div>
+        <div class="card">
+          <span class="tag completed">Completed</span>
+          <h3>Intro to Git &amp; GitHub</h3>
+          <p>Hands-on session covering repositories, commits, branching, pull requests, and GitHub Pages.</p>
+          <p class="meta">Format: Live Lab</p>
+        </div>
+        <div class="card">
+          <span class="tag planned">Planned</span>
+          <h3>Cloud &amp; Azure Fundamentals</h3>
+          <p>Beginner-friendly walkthrough of cloud concepts, student credits, and hosting static apps.</p>
+          <p class="meta">Venue: DYPCET Seminar Hall</p>
         </div>
       </div>
     </section>
@@ -73,31 +101,87 @@
     <section id="announcements" class="section alt">
       <h2>Announcements</h2>
       <ul class="notice-list">
-        <li>
-          <strong>MSE Presentation:</strong> Every group must present a PowerPoint along with a live demo and GitHub repository.
-        </li>
-        <li>
-          <strong>GitHub Pages Hosting:</strong> All website groups should submit their published GitHub Pages link before evaluation.
-        </li>
+        <li><strong>MSE Presentation:</strong> Every group must present their GitHub repo, branch/merge proof, and live GitHub Pages site.</li>
+        <li><strong>GitHub Pages Hosting:</strong> All websites are deployed directly from the <code>main</code> branch.</li>
       </ul>
       <button id="toggleNoticeBtn" class="btn secondary">Show Club Meeting Reminder</button>
       <p id="extraNotice" class="hidden notice-popup">
-        Next alternate-Saturday MLSA session runs from 9:00 AM to 1:00 PM. Bring your laptops!
+        Next alternate-Saturday MLSA session runs from 9:00 AM to 1:00 PM.
       </p>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Who can join the MLSA DYPCET Chapter?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Any student enrolled at D. Y. Patil College of Engineering &amp; Technology interested in coding, cloud, or collaborative projects can join.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do I need prior coding experience?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Not at all. Sessions start from the fundamentals of Git, GitHub, and web development before moving into advanced topics.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>When are club sessions conducted?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Regular workshops and study jams run on alternate Saturdays from 9:00 AM to 1:00 PM.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section alt">
+      <h2>Project Team (Group 11)</h2>
+      <div class="team-grid">
+        <div class="card team-card">
+          <h3>Aaryan</h3>
+          <p>Developer &amp; Contributor</p>
+        </div>
+        <div class="card team-card">
+          <h3>Abhinav</h3>
+          <p>Developer &amp; Contributor</p>
+        </div>
+        <div class="card team-card">
+          <h3>Shreyas</h3>
+          <p>Developer &amp; Contributor</p>
+        </div>
+        <div class="card team-card">
+          <h3>Khushali</h3>
+          <p>Developer &amp; Contributor</p>
+        </div>
+        <div class="card team-card">
+          <h3>Suyash</h3>
+          <p>Developer &amp; Contributor</p>
+        </div>
+      </div>
     </section>
 
     <section id="contact" class="section">
       <h2>Contact Details</h2>
       <div class="contact-box">
-        <p><strong>College:</strong> D. Y. Patil College of Engineering &amp; Technology, Kasaba Bawada, Kolhapur</p>
-        <p><strong>Email:</strong> mlsa.dypcet@example.com</p>
-        <p><strong>Room / Desk:</strong> CSE Department, MLSA Club Cell</p>
+        <p><strong>College:</strong> D. Y. Patil College of Engineering &amp; Technology, Kolhapur</p>
+        <p><strong>Instagram:</strong> <a href="https://www.instagram.com/mlsa_dypcet_chapter/" target="_blank" rel="noopener noreferrer">@mlsa_dypcet_chapter</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/company/mlsa-dypcet-chapter/" target="_blank" rel="noopener noreferrer">MLSA DYPCET Chapter</a></p>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 MLSA Club, DYPCET Kolhapur | Group 11 Mini Project</p>
+  <footer class="footer">
+    <p>&copy; 2026 MLSA Club, DYPCET Kolhapur | Built by Group 11</p>
+    <p class="footer-names">Aaryan, Abhinav, Shreyas, Khushali, Suyash</p>
   </footer>
 
   <script src="script.js"></script>
