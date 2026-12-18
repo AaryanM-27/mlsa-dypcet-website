@@ -1,2 +1,2 @@
 # mlsa-dypcet-website
-The club website for Microsoft Sstudent Ambassadors Club Dypcet Chapter
+The club website for Microsoft Student Ambassadors Club Dypcet Chapter
